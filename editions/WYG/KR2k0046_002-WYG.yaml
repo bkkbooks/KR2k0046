@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2k0046/WYG/v1/juan/2
+seq: 2
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2k0046_WYG_002-1a, image: WYG0531/WYG0531-0083a.png}
+body:
+  text: 湖廣通志巻二輿圖志易曰河出圖洛出書聖人則之此圖之所由昉也繪事相仍萬象昭著觀天察地皆可按而求焉楚固禹貢荆州之域控揚距豫引蜀連黔襟帶江漢包絡湖湘蔚然南國奥區若夫山川城郭開巻瞭然則圖之為功不淺矣國家太平日久地日以開圖日以増百蠻歸懐三楚式廓而我皇上惠民之至意懐逺之宏模皆燦然於億萬人之心目矣猗歟盛哉湖廣通志巻二
+  hash: sha256:077b210eba8ec38da1dca5f689a0dc954cf6f2e7f21f2f0bb24522671bd13a76
+metadata:
+  title: 湖廣通志
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:41:53.476664'
+  juan_title: 卷二
+  source:
+    repository: kanripo
+    path: KR2k0046/KR2k0046_002.txt
+hash: sha256:c1b04b939e350e637cc50e56aaa01ea0377fdedb78c62f6bbb116f2d533fc342
